@@ -1,0 +1,201 @@
+CustomerID,Gender,Age,Annual Income (k$),Spending Score (1-100),Segment,Segment_Label
+1,Male,37,136,62,3,Selective High-Earners
+2,Female,65,109,78,0,High-Value Regulars
+3,Female,43,54,74,0,High-Value Regulars
+4,Male,54,133,14,2,Budget Young Buyers
+5,Male,41,75,82,4,Other Segment
+6,Female,31,76,54,1,Frequent Mid-Income Shoppers
+7,Male,57,67,32,2,Budget Young Buyers
+8,Female,68,32,51,0,High-Value Regulars
+9,Male,31,128,96,3,Selective High-Earners
+10,Male,58,16,85,4,Other Segment
+11,Female,31,36,83,0,High-Value Regulars
+12,Female,55,43,46,0,High-Value Regulars
+13,Female,59,49,78,0,High-Value Regulars
+14,Female,41,31,39,0,High-Value Regulars
+15,Female,56,17,68,0,High-Value Regulars
+16,Female,32,97,64,1,Frequent Mid-Income Shoppers
+17,Female,22,133,25,1,Frequent Mid-Income Shoppers
+18,Male,23,29,27,3,Selective High-Earners
+19,Female,41,51,7,1,Frequent Mid-Income Shoppers
+20,Male,64,76,14,2,Budget Young Buyers
+21,Female,24,128,43,1,Frequent Mid-Income Shoppers
+22,Male,41,99,48,3,Selective High-Earners
+23,Male,54,108,17,2,Budget Young Buyers
+24,Female,28,85,42,1,Frequent Mid-Income Shoppers
+25,Female,55,65,60,0,High-Value Regulars
+26,Female,33,39,24,1,Frequent Mid-Income Shoppers
+27,Male,60,120,34,2,Budget Young Buyers
+28,Female,48,113,37,1,Frequent Mid-Income Shoppers
+29,Female,46,18,51,0,High-Value Regulars
+30,Male,27,102,37,3,Selective High-Earners
+31,Male,42,25,73,4,Other Segment
+32,Male,62,105,33,2,Budget Young Buyers
+33,Male,19,115,43,3,Selective High-Earners
+34,Female,57,30,38,0,High-Value Regulars
+35,Female,43,67,19,1,Frequent Mid-Income Shoppers
+36,Male,55,30,68,4,Other Segment
+37,Female,52,84,24,1,Frequent Mid-Income Shoppers
+38,Female,40,128,30,1,Frequent Mid-Income Shoppers
+39,Male,34,24,79,4,Other Segment
+40,Female,50,63,94,0,High-Value Regulars
+41,Male,25,133,67,3,Selective High-Earners
+42,Female,48,51,91,0,High-Value Regulars
+43,Female,22,31,85,0,High-Value Regulars
+44,Male,51,74,48,2,Budget Young Buyers
+45,Male,50,77,77,4,Other Segment
+46,Female,22,95,33,1,Frequent Mid-Income Shoppers
+47,Male,57,53,46,2,Budget Young Buyers
+48,Female,39,131,54,1,Frequent Mid-Income Shoppers
+49,Female,58,78,96,0,High-Value Regulars
+50,Female,20,49,85,0,High-Value Regulars
+51,Female,27,132,49,1,Frequent Mid-Income Shoppers
+52,Male,43,127,65,3,Selective High-Earners
+53,Male,27,75,21,3,Selective High-Earners
+54,Male,35,18,80,4,Other Segment
+55,Male,52,87,55,2,Budget Young Buyers
+56,Male,25,82,53,3,Selective High-Earners
+57,Female,53,33,76,0,High-Value Regulars
+58,Male,23,92,63,3,Selective High-Earners
+59,Female,27,117,8,1,Frequent Mid-Income Shoppers
+60,Female,48,27,29,0,High-Value Regulars
+61,Female,59,103,18,1,Frequent Mid-Income Shoppers
+62,Female,26,32,73,0,High-Value Regulars
+63,Male,33,106,4,3,Selective High-Earners
+64,Female,66,66,21,1,Frequent Mid-Income Shoppers
+65,Male,69,15,60,4,Other Segment
+66,Male,48,132,69,2,Budget Young Buyers
+67,Female,41,35,50,0,High-Value Regulars
+68,Male,36,87,86,4,Other Segment
+69,Male,49,37,91,4,Other Segment
+70,Male,48,128,14,2,Budget Young Buyers
+71,Female,33,105,95,0,High-Value Regulars
+72,Male,19,113,61,3,Selective High-Earners
+73,Male,25,67,63,3,Selective High-Earners
+74,Male,67,72,10,2,Budget Young Buyers
+75,Female,39,92,62,1,Frequent Mid-Income Shoppers
+76,Male,43,110,72,3,Selective High-Earners
+77,Male,42,118,58,3,Selective High-Earners
+78,Male,58,17,9,2,Budget Young Buyers
+79,Female,21,95,52,1,Frequent Mid-Income Shoppers
+80,Female,22,28,93,0,High-Value Regulars
+81,Female,32,50,72,0,High-Value Regulars
+82,Male,43,116,14,2,Budget Young Buyers
+83,Male,52,45,96,4,Other Segment
+84,Female,43,112,95,0,High-Value Regulars
+85,Female,40,71,17,1,Frequent Mid-Income Shoppers
+86,Female,66,43,80,0,High-Value Regulars
+87,Male,26,55,41,3,Selective High-Earners
+88,Male,47,79,59,2,Budget Young Buyers
+89,Female,46,108,45,1,Frequent Mid-Income Shoppers
+90,Female,42,88,78,0,High-Value Regulars
+91,Male,59,128,99,2,Budget Young Buyers
+92,Female,31,120,79,1,Frequent Mid-Income Shoppers
+93,Female,67,106,93,0,High-Value Regulars
+94,Male,35,88,94,4,Other Segment
+95,Female,46,50,9,1,Frequent Mid-Income Shoppers
+96,Male,45,65,26,2,Budget Young Buyers
+97,Male,62,29,72,4,Other Segment
+98,Female,40,60,59,0,High-Value Regulars
+99,Female,32,128,5,1,Frequent Mid-Income Shoppers
+100,Male,19,66,10,3,Selective High-Earners
+101,Female,36,28,52,0,High-Value Regulars
+102,Male,60,94,62,2,Budget Young Buyers
+103,Female,18,132,17,1,Frequent Mid-Income Shoppers
+104,Male,64,120,17,2,Budget Young Buyers
+105,Female,46,48,13,1,Frequent Mid-Income Shoppers
+106,Female,25,70,56,1,Frequent Mid-Income Shoppers
+107,Female,33,79,1,1,Frequent Mid-Income Shoppers
+108,Female,46,45,57,0,High-Value Regulars
+109,Male,34,47,48,4,Other Segment
+110,Female,23,43,47,1,Frequent Mid-Income Shoppers
+111,Male,52,136,68,2,Budget Young Buyers
+112,Female,52,106,52,1,Frequent Mid-Income Shoppers
+113,Female,24,117,73,1,Frequent Mid-Income Shoppers
+114,Male,32,114,76,3,Selective High-Earners
+115,Female,30,132,92,1,Frequent Mid-Income Shoppers
+116,Female,52,27,80,0,High-Value Regulars
+117,Male,55,122,52,2,Budget Young Buyers
+118,Male,55,23,49,4,Other Segment
+119,Male,66,73,24,2,Budget Young Buyers
+120,Male,57,87,60,2,Budget Young Buyers
+121,Male,34,58,14,3,Selective High-Earners
+122,Female,23,32,93,0,High-Value Regulars
+123,Female,49,38,84,0,High-Value Regulars
+124,Male,65,115,12,2,Budget Young Buyers
+125,Female,68,53,78,0,High-Value Regulars
+126,Female,29,52,12,1,Frequent Mid-Income Shoppers
+127,Male,30,127,72,3,Selective High-Earners
+128,Female,19,32,9,1,Frequent Mid-Income Shoppers
+129,Female,25,126,49,1,Frequent Mid-Income Shoppers
+130,Female,46,127,66,1,Frequent Mid-Income Shoppers
+131,Female,46,88,73,0,High-Value Regulars
+132,Female,37,35,42,0,High-Value Regulars
+133,Male,34,34,92,4,Other Segment
+134,Female,61,49,77,0,High-Value Regulars
+135,Female,41,85,21,1,Frequent Mid-Income Shoppers
+136,Male,60,33,67,4,Other Segment
+137,Female,68,70,73,0,High-Value Regulars
+138,Male,34,29,34,4,Other Segment
+139,Male,28,80,74,3,Selective High-Earners
+140,Male,67,17,89,4,Other Segment
+141,Female,51,101,81,0,High-Value Regulars
+142,Male,33,21,76,4,Other Segment
+143,Male,50,38,63,4,Other Segment
+144,Male,44,36,27,4,Other Segment
+145,Female,65,116,79,0,High-Value Regulars
+146,Female,31,21,37,0,High-Value Regulars
+147,Male,69,67,53,2,Budget Young Buyers
+148,Male,66,87,32,2,Budget Young Buyers
+149,Female,27,77,31,1,Frequent Mid-Income Shoppers
+150,Male,26,98,16,3,Selective High-Earners
+151,Female,45,112,96,0,High-Value Regulars
+152,Male,20,63,15,3,Selective High-Earners
+153,Female,33,116,9,1,Frequent Mid-Income Shoppers
+154,Male,40,53,93,4,Other Segment
+155,Male,68,135,55,2,Budget Young Buyers
+156,Female,69,76,44,0,High-Value Regulars
+157,Male,25,104,74,3,Selective High-Earners
+158,Female,64,121,38,1,Frequent Mid-Income Shoppers
+159,Female,22,111,13,1,Frequent Mid-Income Shoppers
+160,Female,56,118,73,0,High-Value Regulars
+161,Female,61,80,18,1,Frequent Mid-Income Shoppers
+162,Female,64,20,55,0,High-Value Regulars
+163,Male,29,75,94,4,Other Segment
+164,Male,64,37,93,4,Other Segment
+165,Male,24,123,36,3,Selective High-Earners
+166,Female,44,43,78,0,High-Value Regulars
+167,Male,42,42,61,4,Other Segment
+168,Male,34,45,48,4,Other Segment
+169,Male,19,93,14,3,Selective High-Earners
+170,Male,58,84,38,2,Budget Young Buyers
+171,Male,35,130,65,3,Selective High-Earners
+172,Male,52,65,98,4,Other Segment
+173,Female,39,49,1,1,Frequent Mid-Income Shoppers
+174,Female,37,21,72,0,High-Value Regulars
+175,Female,64,15,84,0,High-Value Regulars
+176,Male,22,60,95,4,Other Segment
+177,Female,56,127,42,1,Frequent Mid-Income Shoppers
+178,Male,56,78,12,2,Budget Young Buyers
+179,Female,37,124,27,1,Frequent Mid-Income Shoppers
+180,Female,31,27,85,0,High-Value Regulars
+181,Female,18,26,87,0,High-Value Regulars
+182,Male,66,116,64,2,Budget Young Buyers
+183,Male,67,28,13,2,Budget Young Buyers
+184,Female,30,21,13,1,Frequent Mid-Income Shoppers
+185,Male,19,64,48,3,Selective High-Earners
+186,Male,24,127,59,3,Selective High-Earners
+187,Male,21,99,4,3,Selective High-Earners
+188,Male,61,27,68,4,Other Segment
+189,Male,64,117,54,2,Budget Young Buyers
+190,Male,25,117,2,3,Selective High-Earners
+191,Female,56,112,10,1,Frequent Mid-Income Shoppers
+192,Female,27,125,45,1,Frequent Mid-Income Shoppers
+193,Female,37,44,72,0,High-Value Regulars
+194,Male,49,134,82,2,Budget Young Buyers
+195,Female,55,54,43,0,High-Value Regulars
+196,Male,63,112,30,2,Budget Young Buyers
+197,Male,20,85,96,3,Selective High-Earners
+198,Male,28,110,46,3,Selective High-Earners
+199,Male,32,91,32,3,Selective High-Earners
+200,Female,34,93,44,1,Frequent Mid-Income Shoppers
